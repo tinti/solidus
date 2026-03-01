@@ -34,6 +34,7 @@ module Spree
       :taxon_attributes,
       :taxonomy_attributes,
       :user_attributes,
+      :role_attributes,
       :variant_attributes
     ]
 
@@ -139,6 +140,8 @@ module Spree
     # admin owns. Creating a user with an email is handled separate at the
     # controller level.
     @@user_attributes = [:password, :password_confirmation, customer_metadata: {}]
+
+    @@role_attributes = [:name, :description, permission_set_ids: []]
 
     @@variant_attributes = [
       :name, :presentation, :cost_price, :lock_version,

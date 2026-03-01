@@ -120,6 +120,8 @@ module Spree
 
     preference :user_attributes, :array, default: [:id, :email, :created_at, :updated_at, :customer_metadata]
 
+    preference :role_attributes, :array, default: [:id, :name, :description, :permission_set_ids]
+
     preference :property_attributes, :array, default: [:id, :name, :presentation]
 
     preference :stock_location_attributes, :array, default: [

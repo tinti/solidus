@@ -118,6 +118,7 @@ Spree::Core::Engine.routes.draw do
     resources :stock_items, only: [:index, :update, :destroy]
 
     resources :stores
+    resources :roles
 
     resources :store_credit_events, only: [] do
       collection do

@@ -27,6 +27,7 @@ module Spree
         :creditcard_attributes,
         :payment_source_attributes,
         :user_attributes,
+        :role_attributes,
         :property_attributes,
         :stock_location_attributes,
         :stock_movement_attributes,
